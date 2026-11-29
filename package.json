@@ -18,8 +18,8 @@
     "test:unit": "node --test 'dist/**/*.test.js'"
   },
   "dependencies": {
-    "@google-cloud/storage": "^7.19.0",
-    "@google-cloud/vision": "^5.3.4",
+    "@google-cloud/storage": "^9.0.0",
+    "@google-cloud/vision": "^6.2.0",
     "compression": "^1.8.2",
     "connect-mongo": "^6.0.0",
     "cors": "^2.8.5",
@@ -58,5 +58,10 @@
     "string-width": "^8.1.0",
     "tailwindcss": "^4.1.18",
     "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "@tailwindcss/typography": {
+      "postcss-selector-parser": "^6.1.5"
+    }
   }
 }
