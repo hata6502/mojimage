@@ -13,5 +13,7 @@ jobs:
         with:
           node-version: lts/*
       - run: npm ci
-
+      - run: npm run build
       - run: npm test
+        env:
+          IMAGE_BUCKET_NAME: image-mojimage-development

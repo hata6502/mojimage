@@ -84,7 +84,8 @@ imagesRouter.post(
     const height = data.height * zoom;
 
     const analyzeResponse = await openai.responses.parse({
-      model: "gpt-5.2",
+      model: "gpt-6.1-terra",
+      reasoning: { effort: "medium" },
       input: [
         {
           role: "user",
