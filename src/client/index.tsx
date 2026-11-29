@@ -199,7 +199,7 @@ const App: FunctionComponent<{
           <span>
             {new Date().getFullYear()}{" "}
             <a
-              href="https://twitter.com/hata6502"
+              href="https://twitter.com/hato6502"
               target="_blank"
               className="underline hover:text-gray-600"
             >
