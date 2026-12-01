@@ -7,6 +7,7 @@ export const session = expressSession({
   secret: getSessionSecret(),
   name: "mojimage",
   resave: false,
+  rolling: true,
   saveUninitialized: false,
   cookie: {
     secure: {
